@@ -1,0 +1,11 @@
+{
+  "name": "soccerstar-lite-api",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "server.js",
+  "dependencies": {
+    "fastify": "^4.28.1",
+    "fastify-cors": "^8.5.0",
+    "socket.io": "^4.7.5"
+  }
+}

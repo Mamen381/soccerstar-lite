@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SoccerStar-Lite</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-green-200 to-emerald-300 text-slate-800">
+  <div class="max-w-3xl mx-auto p-6">
+    <header class="flex items-center justify-between mb-6">
+      <h1 class="text-3xl font-black">⚽ SoccerStar‑Lite</h1>
+      <button id="installBtn" class="px-3 py-1 rounded-xl bg-white/70 hover:bg-white shadow">Instalar (PWA)</button>
+    </header>
+
+    <section class="grid gap-4 md:grid-cols-2">
+      <div class="p-4 bg-white/80 rounded-2xl shadow">
+        <h2 class="text-xl font-bold mb-2">Login (mock)</h2>
+        <input id="name" class="w-full border rounded px-3 py-2 mb-2" placeholder="O teu nome">
+        <button id="loginBtn" class="w-full bg-emerald-600 text-white px-4 py-2 rounded-xl hover:bg-emerald-700">Entrar</button>
+        <p id="hello" class="mt-2 text-sm text-slate-600"></p>
+      </div>
+
+      <div class="p-4 bg-white/80 rounded-2xl shadow">
+        <h2 class="text-xl font-bold mb-2">Treino — Remate (timing)</h2>
+        <canvas id="game" width="480" height="120" class="w-full border rounded"></canvas>
+        <button id="trainBtn" class="mt-2 w-full bg-emerald-600 text-white px-4 py-2 rounded-xl hover:bg-emerald-700">Registar treino</button>
+        <p id="trainMsg" class="mt-2 text-sm text-slate-600"></p>
+      </div>
+    </section>
+
+    <footer class="mt-8 text-xs text-slate-600">MVP demo — 100% grátis para começar</footer>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+  <link rel="manifest" href="manifest.webmanifest">
+</body>
+</html>
